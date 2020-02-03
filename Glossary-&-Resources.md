@@ -1,5 +1,4 @@
-# Glossary and Resources
-## Glossary
+# Glossary
 
 * **language** - a system of communication used by a particular country or community. [ISO 639](https://en.wikipedia.org/wiki/ISO_639) is the main standard used to define language codes.
 * **locale** - the implementation of a language in a given market, including formatting (numbers, date, etc), common expressions and cultural differences. For example, French France (fr-FR) is different than French Canada (fr-CA). [BCP 47](https://en.wikipedia.org/wiki/IETF_language_tag) is the main standard used to define locale codes.
@@ -17,5 +16,5 @@
 * **placeholder** - a piece of information inline within a segment that should not be translated. Usually represented in the UI as an indivisible widget (or substring).
 * **Natural Language Generation (NLG)** - a process that transforms structured data into natural language.
 
-## Resources
+# Resources
 * [Localization Essentials (Udacity)](https://www.udacity.com/course/localization-essentials--ud610) - free
