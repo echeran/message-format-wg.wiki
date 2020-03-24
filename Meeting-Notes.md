@@ -10,4 +10,4 @@
 
 * [2020-01-27](https://github.com/unicode-org/message-format-wg/blob/master/meetings/2020/notes-2020-01-27.md)
 
-
+* [2020-02-24](https://github.com/unicode-org/message-format-wg/blob/master/meetings/2020/notes-2020-02-24.md)
